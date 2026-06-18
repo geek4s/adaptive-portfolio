@@ -1,0 +1,6 @@
+{
+  "name": "Portfolio OS",
+  "description": "An adaptive premium portfolio engine that dynamically translates narration, project metrics, and architecture diagrams based on the visitor's professional persona using Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
